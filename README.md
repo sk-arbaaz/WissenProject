@@ -1,7 +1,7 @@
 🌍 Holiday Calendar App
 A full-stack web application that displays public holidays for selected countries using data from the Nager.Date API.
 
-📌 Features
+📌 Features 
 Select from 5 supported countries: 🇺🇸 US, 🇷🇺 RU, 🇩🇪 DE, 🇵🇱 PL, 🇺🇦 UA
 Toggle between 1-month or 3-month calendar views
 Navigate through months with next/previous buttons
